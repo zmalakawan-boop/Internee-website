@@ -1,0 +1,22 @@
+.row {
+    margin-top: 0px;
+}
+
+.container {
+    margin: 70px 0px;
+}
+
+.container h1 {
+    font-family: Arial;
+    font-weight: 600;
+    font-size: 60px;
+}
+
+.container p {
+    font-weight: bolder;
+}
+
+.container button {
+    height: 60px;
+    width: 200px;
+}
